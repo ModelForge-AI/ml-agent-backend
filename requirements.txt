@@ -1,0 +1,53 @@
+# Core Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# ML & Data Science
+scikit-learn==1.4.0
+xgboost==2.0.3
+pandas==2.2.0
+numpy==1.26.3
+shap==0.44.1
+imbalanced-learn==0.12.0
+
+# Visualization
+matplotlib==3.8.2
+seaborn==0.13.1
+plotly==5.18.0
+
+# Data Generation
+faker==22.6.0
+sdv==1.9.0
+
+# Database & Cache
+pymongo==4.6.1
+motor==3.3.2  # Async MongoDB
+redis==5.0.1
+
+# Task Queue (Optional for MVP)
+# celery==5.3.6
+# flower==2.0.1
+
+# Authentication & Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-dotenv==1.0.0
+
+# File Processing
+openpyxl==3.1.2
+xlrd==2.0.1
+
+# LLM Integration
+openai==1.10.0
+# anthropic==0.8.1  # Alternative
+
+# Testing
+pytest==7.4.4
+pytest-asyncio==0.23.3
+httpx==0.26.0
+
+# Code Quality
+black==24.1.1
+flake8==7.0.0
+isort==5.13.2
